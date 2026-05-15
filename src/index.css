@@ -1,0 +1,59 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #f2f2f2;
+  --card-bg: #fff;
+  --border: #e5e5e5;
+  --text: #4d4d4d;
+  --text-light: #999;
+  --accent: #6b5ce7;
+  --accent-hover: #5a4dd1;
+  --danger: #e57373;
+  --check-done: #6b5ce7;
+  --shadow: 0 2px 20px rgba(0,0,0,0.08);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1a1a2e;
+    --card-bg: #16213e;
+    --border: #2a2a4a;
+    --text: #c9d1d9;
+    --text-light: #6e7681;
+    --accent: #9d8df1;
+    --accent-hover: #b5a7f5;
+    --danger: #ef9a9a;
+    --check-done: #9d8df1;
+    --shadow: 0 2px 20px rgba(0,0,0,0.4);
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 60px 16px 40px;
+}
+
+#root {
+  width: 100%;
+  max-width: 560px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+input {
+  font-family: inherit;
+  font-size: inherit;
+}
